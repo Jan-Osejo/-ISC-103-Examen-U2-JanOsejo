@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculadoraRpn.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9f3abacf84f4dbdc8c406b1ff3a3368c4b8901c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c260af81df496952b2143e5b65d0b5ee8a6d55dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculadoraRpn.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculadoraRpn.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
